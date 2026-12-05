@@ -1,0 +1,41 @@
+say .jar file is x.jar
+
+1. extracted folder:
+
+	mkdir extracted
+	cd extracted
+	jar xf x.jar
+
+2. decompile folder:
+
+	java -jar vineflower.jar x.jar decompiled
+	
+3. copy .java file to be edited into folder "a", say the .java file is y.java
+
+4. copy original .jar file to "a"
+
+5. compile edited .java to .class files, (in powershell), (minecraft instance of this version must've been loaded atleast once), (replace java & version variables incase ur using older minecraft versions)
+
+	$folder  = "a"       
+	$jar     = "x.jar"   
+	$source  = "y.java"  
+	$version = "26.3"    
+	$java    = 25        
+
+	cd $folder
+
+	$mc = "$env:APPDATA\.minecraft"
+	$libs = (Get-ChildItem "$mc\libraries" -Recurse -Filter *.jar).FullName
+	$cp = (@($jar, "$mc\versions\$version\$version.jar") + $libs) -join ";"
+
+	$cpArg = '-cp "' + $cp.Replace('\','/') + '"'
+	[IO.File]::WriteAllText("$PWD\javac.args", $cpArg)
+
+	javac --release $java -proc:none -encoding UTF-8 "@javac.args" -d out $source
+	
+6. find the generated class files in "out" folder and use it to replace the .class files in the extracted folder
+
+7. generate new .jar
+
+	cd extracted
+	jar cfM new.jar .
