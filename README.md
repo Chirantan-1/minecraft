@@ -50,7 +50,7 @@ Note: if using option iii then include all dependencied of the mod in the folder
 
 **Examples:**
 
-{minecraft version number} -> 1.21.11 or 26.3, etc
+{minecraft version number} -> 1.21.11 or 26.3, etc<br>
 {java version to use} -> 21 or 25, etc
 
 **Working:**
