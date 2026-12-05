@@ -77,9 +77,10 @@ Note: if using option iii then include all dependencied of the mod in the folder
 1. the script extracts the .jar
 2. decompiles using vineflower
 3. prepares for compilation
-4. compiles the specified .java file to .class file
-5. repacks into .jar
-6. verifies .jar
+4. compiles the specified .java files to .class files
+5. replaces .class files
+6. repacks into .jar
+7. verifies .jar
 
 **To know:**
 
