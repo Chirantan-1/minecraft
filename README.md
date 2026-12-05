@@ -10,6 +10,7 @@ Requirements:
 - required dependancy jars of the mod to be edited
 
 Structure:
+
   random_fldr/
   ├── run.py
   ├── vineflower.jar
