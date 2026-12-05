@@ -1,3 +1,5 @@
+original steps i used to edit mods before i turned it into this automatic tool
+
 say .jar file is x.jar
 
 1. extracted folder:
