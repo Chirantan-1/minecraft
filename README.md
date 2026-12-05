@@ -17,7 +17,7 @@ Structure:
   ├── mod.jar <br>
   ├── x.txt <br>
   ├── dependencies/ <br>
-  │         ├── fabric-loader.jar <br>
+  │&emsp;├── fabric-loader.jar <br>
   │         ├── fabric-api.jar <br>
   │         ├── malilib.jar <br>
   │         ├── 26.3.jar <br>
