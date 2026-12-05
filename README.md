@@ -11,7 +11,7 @@ Requirements:
 
 Structure:
 
-  random_fldr/ \n
+  random_fldr/ <br>
   ├── run.py
   ├── vineflower.jar
   ├── mod.jar
